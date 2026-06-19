@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jenil-Meesho-1808 Extension</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <div class="title-box">
+        <h1>JENIL-MEESHO-1808</h1>
+        <span class="subtitle">AUTOFILL TOOL</span>
+        <p style="
+              font-size: 9px;
+              color: #888;
+              margin-bottom: 5px;
+              text-align: center;
+            ">
+          TRAIN ONCE • FILL INSTANTLY
+        </p>
+      </div>
+    </header>
+
+    <!-- MAIN APP SECTION (Hidden by default) -->
+    <div id="app-section">
+      <section class="profile-section">
+        <label for="profileSelect">[ SELECT PROFILE ]</label>
+        <select id="profileSelect">
+          <option value="" disabled selected>-- Choose --</option>
+        </select>
+
+        <div class="profile-actions">
+          <button id="btnNewProfile" class="btn-retro" title="Create New Profile">
+            + NEW
+          </button>
+          <button id="btnEditProfile" class="btn-retro" title="Edit Name">
+            EDIT
+          </button>
+          <button id="btnDeleteProfile" class="btn-retro btn-danger" title="Delete Profile">
+            DEL
+          </button>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="action-section">
+        <button id="btnCapture" class="btn-retro btn-primary btn-large">
+          <span class="btn-icon">►</span> CAPTURE
+        </button>
+        <button id="btnAutofill" class="btn-retro btn-success btn-large">
+          <span class="btn-icon">▶▶</span> AUTOFILL
+        </button>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="io-section">
+        <label>[ PROFILE BACKUP ]</label>
+        <div class="io-actions">
+          <button id="btnExport" class="btn-retro btn-small">↓ EXPORT</button>
+          <button id="btnImport" class="btn-retro btn-small">↑ IMPORT</button>
+        </div>
+        <input type="file" id="importFile" accept=".json" style="display: none" />
+      </section>
+
+      <div id="statusMessage" class="status-message"></div>
+    </div>
+    <!-- End of #app-section -->
+
+    <footer class="footer">
+      POWERED BY
+      <span style="text-decoration: underline">
+        Jenil-Meesho-1808 Extension
+      </span>
+    </footer>
+  </div>
+
+  <script src="popup.js" type="module"></script>
+</body>
+
+</html>

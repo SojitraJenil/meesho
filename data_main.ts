@@ -1,0 +1,1 @@
+const Data = { "success": true, "plan": "trial", "email": "sojitrasojitra0@gmail.com", "hoursLeft": 24, "expiresAt": "2026-06-19T13:55:04.337Z" }
